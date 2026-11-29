@@ -1,0 +1,29 @@
+# Папки виртуального окружения
+venv/
+.venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Файлы IDE (например, PyCharm, VSCode)
+.idea/
+.vscode/
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
+
+# Файлы с секретными данными (пароли, ключи API)
+.env
+*.env
+config.ini
+
+# Файлы сборки и дистрибутивы
+dist/
+build/
+*.egg-info/
+
+# Одноразовый скрипт, в репозиторий не входит
+train_with_save_of_progress.py
